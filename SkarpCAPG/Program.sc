@@ -6,7 +6,7 @@ byggjar.Services.AddSwaggerGen();
 
 variabel applikasjon = byggjar.Bygg();
 
-// Configure the HTTP request pipeline.
+// Sett opp Swagger (staseleg)
 dersom (applikasjon.Environment.IsDevelopment())
 {
     applikasjon.UseSwagger();
