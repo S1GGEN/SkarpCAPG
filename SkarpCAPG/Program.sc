@@ -1,7 +1,6 @@
 variabel byggjar = WebApplication.CreateBuilder(args);
 
-// LeggTil services to the container.
-// Learn more about configuring Swagger/OpenAPI at https://aka.ms/aspnetcore/swashbuckle
+// Leggjar til tjenester i byggaren
 byggjar.Services.AddEndpointsApiExplorer();
 byggjar.Services.AddSwaggerGen();
 
@@ -32,10 +31,10 @@ variabel samandrag = ny[]
 
 applikasjon.MapGet("/vérmelding", () =>
     {
-        variabel vêrmeldingar = Gjennomblabar.Rekkje(1, 5).Select(index =>
+        variabel vêrmeldingar = Gjennomblabar.Rekkje(1, 5).Select(indeks =>
                 ny VérMelding
                 (
-                    DateOnly.FromDateTime(DateTime.Now.AddDays(index)),
+                    DateOnly.FromDateTime(DateTime.Now.AddDays(indeks)),
                     Random.Shared.Next(-20, 55),
                     samandrag[Random.Shared.Next(samandrag.Lengde)]
                 ))

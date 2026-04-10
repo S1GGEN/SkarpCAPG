@@ -11,6 +11,10 @@ Bygg `SkarpCTilCSharp\03 SkarpCTilCSharp.csproj`.
 
 Kjøyr `SkarpCTilCSharp\bin\Debug\net9.0>skarpc_to_csharp.exe <sti-til-denne-mappa>`.
 
+For å konvertere CSharp til SkarpC, kjøyr
+
+`CSharpTilSkarpC\bin\Debug\net9.0\csharp_to_skarpc.exe <sti-til-denne-mappa>`
+
 ## Kjøyring
 
 Kjøyr prosjektet ved å kjøyre `dotnet run`.
