@@ -1,0 +1,6 @@
+@SkarpCAPG_HostAddress = http://localhost:5218
+
+GET {{SkarpCAPG_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
