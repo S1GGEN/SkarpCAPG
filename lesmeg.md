@@ -2,8 +2,7 @@
 
 Dette er eit APG (applikasjonsprogrammeringsgrensesnitt) skreve i Skarp C
 
-[Sjå prosjekt på Git-navet](https://github.com/tomahg/SkarpC)
-
+[Sjå prosjektet til Skarp C på Git-navet](https://github.com/tomahg/SkarpC)
 
 ## Installering
 
